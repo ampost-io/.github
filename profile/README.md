@@ -2,8 +2,8 @@
 
 **One API to publish, schedule and track posts on every social network.**
 
-[Ampost](https://ampost.io?ref=github) posts to Instagram, Facebook, Threads, X, YouTube, Pinterest,
-Bluesky, Telegram and Discord with one call: text, images, videos, threads and first comments, checked
+[Ampost](https://ampost.io?ref=github) posts to Instagram, Facebook, Threads, TikTok, X, YouTube,
+Pinterest, Bluesky, Telegram and Discord with one call: text, images, videos, threads and first comments, checked
 against each platform's rules before anything is sent. Use it from code (REST API and SDKs), from AI
 agents (hosted MCP server) or from no-code tools.
 
